@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fbf8f1;
+  --foreground: #1c1a16;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Textura sutil de grano, usada solo en secciones oscuras (SaaS/App) para dar
+   profundidad premium sin recurrir a gradientes genéricos. */
+.grain-dark {
+  background-image: radial-gradient(circle at 1px 1px, rgba(212, 160, 23, 0.08) 1px, transparent 0);
+  background-size: 22px 22px;
+}
