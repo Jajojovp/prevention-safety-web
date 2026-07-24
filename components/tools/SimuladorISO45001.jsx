@@ -28,16 +28,16 @@ export default function SimuladorISO45001() {
       : "Buena preparación: enfócate en cerrar hallazgos menores antes de la auditoría externa.";
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <div className="space-y-3">
         {CLAUSULAS.map((c) => (
-          <div key={c.id} className="rounded-xl border border-ink/10 p-4">
-            <div className="font-semibold text-[14px] text-ink">{c.nombre}</div>
-            <div className="mt-1 text-[13px] text-ink-soft">{c.desc}</div>
+          <div key={c.id} className="rounded-xl border border-gold/10 p-4">
+            <div className="font-semibold text-[14px] text-cream">{c.nombre}</div>
+            <div className="mt-1 text-[13px] text-cream/70">{c.desc}</div>
             <select
               value={valores[c.id]}
               onChange={(e) => setValores((prev) => ({ ...prev, [c.id]: e.target.value }))}
-              className="mt-3 w-full rounded-xl border border-ink/15 px-4 py-2.5 bg-white text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+              className="mt-3 w-full rounded-xl border border-gold/15 px-4 py-2.5 bg-surface text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
             >
               <option value="0">No implementado</option>
               <option value="0.5">Parcialmente implementado</option>
@@ -51,8 +51,8 @@ export default function SimuladorISO45001() {
         <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
           Puntaje de preparación
         </span>
-        <p className="mt-2 font-display text-2xl font-bold text-ink">{porcentaje}%</p>
-        <p className="mt-2 text-sm text-ink-soft">{mensaje}</p>
+        <p className="mt-2 font-display text-2xl font-bold text-cream">{porcentaje}%</p>
+        <p className="mt-2 text-sm text-cream/70">{mensaje}</p>
       </div>
     </div>
   );

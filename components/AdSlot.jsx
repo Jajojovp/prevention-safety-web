@@ -27,7 +27,7 @@ export default function AdSlot({ slot = "0000000000", format = "auto", label = "
 
   return (
     <div className={`w-full flex flex-col items-center gap-1 ${className}`}>
-      <span className="text-[10px] uppercase tracking-[0.2em] text-ink-soft/60 font-mono">
+      <span className="text-[10px] uppercase tracking-[0.2em] text-cream/60 font-mono">
         {label}
       </span>
       <ins

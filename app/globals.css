@@ -3,13 +3,17 @@
 @tailwind utilities;
 
 :root {
-  --background: #fbf8f1;
-  --foreground: #1c1a16;
+  --color-gold: #D4A017;
+  --color-gold-light: #F0B429;
+  --color-coal: #0F0D0A;
+  --color-cream: #F5ECD7;
+  --color-surface: #201C14;
+  --color-surface-2: #2A2419;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
+  color: var(--color-cream);
+  background: var(--color-coal);
 }
 
 @layer utilities {

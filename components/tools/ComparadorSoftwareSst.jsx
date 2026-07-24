@@ -20,13 +20,13 @@ export default function ComparadorSoftwareSst() {
   );
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <label className="flex flex-col gap-1.5 text-sm max-w-xs">
-        <span className="font-medium text-ink">Tamaño de empresa</span>
+        <span className="font-medium text-cream">Tamaño de empresa</span>
         <select
           value={tamano}
           onChange={(e) => setTamano(e.target.value)}
-          className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+          className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
         >
           <option value="">Todos los tamaños</option>
           {TAMANOS.slice(1).map((t) => (
@@ -37,13 +37,13 @@ export default function ComparadorSoftwareSst() {
 
       <div className="mt-6 space-y-4">
         {filtrados.length === 0 ? (
-          <p className="text-center text-ink-soft py-10">No hay resultados para ese filtro.</p>
+          <p className="text-center text-cream/70 py-10">No hay resultados para ese filtro.</p>
         ) : (
           filtrados.map((s) => (
-            <div key={s.nombre} className="rounded-xl border border-ink/10 p-5">
+            <div key={s.nombre} className="rounded-xl border border-gold/10 p-5">
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
-                  <h3 className="font-display font-bold text-ink">{s.nombre}</h3>
+                  <h3 className="font-display font-bold text-cream">{s.nombre}</h3>
                   <div className="mt-1.5 flex gap-2">
                     <span className="inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{s.tamano}</span>
                     <span className="inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{s.norma}</span>
@@ -51,7 +51,7 @@ export default function ComparadorSoftwareSst() {
                 </div>
                 <p className="font-bold" style={{ color: "#9c7a10" }}>{s.precioDesde}</p>
               </div>
-              <ul className="mt-3 list-disc pl-5 text-[13px] text-ink-soft space-y-1">
+              <ul className="mt-3 list-disc pl-5 text-[13px] text-cream/70 space-y-1">
                 {s.destacado.map((d) => (
                   <li key={d}>{d}</li>
                 ))}
@@ -61,7 +61,7 @@ export default function ComparadorSoftwareSst() {
         )}
       </div>
 
-      <p className="mt-5 text-xs text-ink-soft">
+      <p className="mt-5 text-xs text-cream/70">
         Precios referenciales de mercado. Verifica condiciones directamente con cada proveedor antes de decidir.
       </p>
     </div>

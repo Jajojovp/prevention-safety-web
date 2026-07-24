@@ -15,12 +15,12 @@ const MUTUALIDADES = [
 
 export default function ComparadorMutualidades() {
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <div className="grid sm:grid-cols-3 gap-4">
         {MUTUALIDADES.map((m) => (
-          <div key={m.nombre} className="rounded-xl border border-ink/10 p-4">
-            <h3 className="font-display font-bold text-ink text-[15px]">{m.nombre}</h3>
-            <p className="mt-1.5 text-[13px] text-ink-soft">{m.desc}</p>
+          <div key={m.nombre} className="rounded-xl border border-gold/10 p-4">
+            <h3 className="font-display font-bold text-cream text-[15px]">{m.nombre}</h3>
+            <p className="mt-1.5 text-[13px] text-cream/70">{m.desc}</p>
           </div>
         ))}
       </div>
@@ -31,7 +31,7 @@ export default function ComparadorMutualidades() {
         cotización directa con tu historial de accidentabilidad.
       </div>
 
-      <p className="mt-4 text-xs text-ink-soft">
+      <p className="mt-4 text-xs text-cream/70">
         Comparación informativa general. No constituye cotización, oferta comercial ni recomendación de
         afiliación a una mutualidad en particular.
       </p>

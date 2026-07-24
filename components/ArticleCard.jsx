@@ -9,15 +9,15 @@ export default function ArticleCard({ article }) {
   const category = getKnowledgeCategoryBySlug(article.category);
 
   return (
-    <Link href={`/conocimiento/articulos/${article.slug}`} className="group block py-7 border-b border-ink/10">
+    <Link href={`/conocimiento/articulos/${article.slug}`} className="group block py-7 border-b border-gold/10">
       <span className="font-mono text-[11px] uppercase tracking-wider" style={{ color: "#9c7a10" }}>
         {category?.short}
       </span>
-      <h2 className="mt-2 font-display text-2xl font-bold text-ink leading-snug group-hover:text-gold-light transition-colors">
+      <h2 className="mt-2 font-display text-2xl font-bold text-cream leading-snug group-hover:text-gold-light transition-colors">
         {article.title}
       </h2>
-      <p className="mt-2 text-ink-soft leading-relaxed">{article.dek}</p>
-      <p className="mt-3 text-sm text-ink-soft font-mono">
+      <p className="mt-2 text-cream/70 leading-relaxed">{article.dek}</p>
+      <p className="mt-3 text-sm text-cream/70 font-mono">
         {formatDate(article.date)} · {article.readMinutes} min de lectura
       </p>
     </Link>

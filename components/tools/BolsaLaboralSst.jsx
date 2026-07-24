@@ -24,18 +24,18 @@ export default function BolsaLaboralSst() {
   );
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <div className="grid sm:grid-cols-2 gap-4">
         <label className="flex flex-col gap-1.5 text-sm">
-          <span className="font-medium text-ink">Región</span>
-          <select value={region} onChange={(e) => setRegion(e.target.value)} className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
+          <span className="font-medium text-cream">Región</span>
+          <select value={region} onChange={(e) => setRegion(e.target.value)} className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
             <option value="">Todas las regiones</option>
             {REGIONES.slice(1).map((r) => <option key={r} value={r}>{r}</option>)}
           </select>
         </label>
         <label className="flex flex-col gap-1.5 text-sm">
-          <span className="font-medium text-ink">Área</span>
-          <select value={area} onChange={(e) => setArea(e.target.value)} className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
+          <span className="font-medium text-cream">Área</span>
+          <select value={area} onChange={(e) => setArea(e.target.value)} className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
             <option value="">Todas las áreas</option>
             {AREAS.slice(1).map((a) => <option key={a} value={a}>{a}</option>)}
           </select>
@@ -44,13 +44,13 @@ export default function BolsaLaboralSst() {
 
       <div className="mt-6 space-y-4">
         {filtradas.length === 0 ? (
-          <p className="text-center text-ink-soft py-10">No hay vacantes con esos filtros.</p>
+          <p className="text-center text-cream/70 py-10">No hay vacantes con esos filtros.</p>
         ) : (
           filtradas.map((v) => (
-            <div key={v.cargo + v.empresa} className="rounded-xl border border-ink/10 p-5 flex flex-wrap items-center justify-between gap-4">
+            <div key={v.cargo + v.empresa} className="rounded-xl border border-gold/10 p-5 flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h3 className="font-display font-bold text-ink">{v.cargo}</h3>
-                <p className="mt-1 text-[13px] text-ink-soft">{v.empresa} · {v.region} · {v.modalidad}</p>
+                <h3 className="font-display font-bold text-cream">{v.cargo}</h3>
+                <p className="mt-1 text-[13px] text-cream/70">{v.empresa} · {v.region} · {v.modalidad}</p>
                 <span className="mt-2 inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{v.area}</span>
               </div>
               <div className="text-right">
@@ -67,7 +67,7 @@ export default function BolsaLaboralSst() {
         )}
       </div>
 
-      <p className="mt-5 text-xs text-ink-soft">
+      <p className="mt-5 text-xs text-cream/70">
         Vacantes de ejemplo — pendiente cargar ofertas reales mediante alianzas comerciales.
       </p>
     </div>

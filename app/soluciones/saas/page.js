@@ -1,143 +1,116 @@
 import Link from "next/link";
-import AdSlot from "@/components/AdSlot";
+import { Shield, TrendingDown, FileCheck, Users, AlertTriangle, BarChart3, CheckCircle, ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "SafetyPro — Plataforma SaaS de gestión SST, ISO 45001/14001/9001/27001",
-  description:
-    "SafetyPro: gestión documental, auditorías, CAPA, incidentes, IPER e indicadores en una sola plataforma con IA predictiva para SST, calidad y medio ambiente. 30 páginas, 101 endpoints.",
-  keywords: ["software de gestión SST", "sistema de gestión integrado ISO", "plataforma de prevención de riesgos", "IA predictiva de accidentes"],
-  alternates: { canonical: "/soluciones/saas" },
+  title: "SafetyPro SaaS — SGI para ISO 45001, 14001, 9001, 27001",
+  description: "Plataforma SaaS de Gestión de Seguridad y Salud Ocupacional. Cumple con ISO 45001, 14001, 9001 y 27001. IA Predictiva, BSC, Mercado Pago.",
+  robots: { index: true, follow: true },
 };
 
-const PILARES = [
-  {
-    titulo: "ISO 45001 — Seguridad y salud en el trabajo",
-    items: ["Matriz IPER 5×5", "Registro de incidentes con CAPA vinculada", "Permisos de trabajo digitales (PTW, LOTO, espacios confinados)"],
-  },
-  {
-    titulo: "ISO 14001 — Medio ambiente",
-    items: ["Aspectos e impactos ambientales", "Huella de CO₂ (Scope 1/2/3)", "Gestión de residuos"],
-  },
-  {
-    titulo: "ISO 9001 — Calidad",
-    items: ["No conformidades mayor/menor/observación", "Análisis de causa raíz", "CAPA vinculado"],
-  },
-  {
-    titulo: "ISO 27001 — Seguridad de la información",
-    items: ["Inventario de activos (CIA)", "Riesgos probabilidad × impacto", "Controles del Anexo A"],
-  },
+const problems = [
+  { icon: AlertTriangle, title: "Multas por incumplimiento", desc: "Las multas por incumplimiento en SST pueden superar los $100.000.000 CLP. Un SGI actualizado es tu mejor defensa." },
+  { icon: TrendingDown, title: "Accidentes que afectan tu negocio", desc: "Cada accidente cuesta más que vidas: paraliza producción, suben primas, daña reputación. La prevención predictiva reduce hasta un 60% los incidentes." },
+  { icon: FileCheck, title: "Papeles y planillas que te detienen", desc: "¿Todavía con Excel y carpetas físicas? SafetyPro automatiza el 80% de la gestión documental SST." },
+  { icon: Users, title: "Equipos que necesitan herramientas", desc: "Tus prevencionistas merecen herramientas digitales. No más planillas manuales ni correos perdidos." },
 ];
 
-const DIFERENCIADORES = [
-  { titulo: "IA predictiva real", desc: "No es un chat: detecta causas raíz y anticipa incidentes a partir del historial." },
-  { titulo: "Gestión financiera SST", desc: "ROI de prevención y costos bajo el modelo Heinrich 4:1, en pesos reales." },
-  { titulo: "BSC alineado a SGI", desc: "Balanced Scorecard con 4 perspectivas conectado a los objetivos corporativos." },
-  { titulo: "Matriz legal chilena", desc: "DS 44, Ley 16.744 e ISO en un solo lugar, con alertas de cambios normativos." },
-  { titulo: "Automatización SI → ENTONCES", desc: "Reglas activas por defecto: documento por vencer, incidente crítico, hallazgo mayor, etc." },
-  { titulo: "Perfil de riesgo por trabajador", desc: "Modelo predictivo que considera fatiga y señales de salud mental." },
+const modules = [
+  { icon: Shield, title: "Gestión de Riesgos IPER", desc: "Matriz 5×5, registro de peligros, evaluación y controles. Trazabilidad completa." },
+  { icon: BarChart3, title: "IA Predictiva", desc: "Anticipa incidentes antes de que ocurran. Detecta patrones, causas raíz y tendencias." },
+  { icon: FileCheck, title: "Permisos de Trabajo Digitales", desc: "PTW, LOTO, espacios confinados. Todo digital, trazable y firmado electrónicamente." },
+  { icon: Users, title: "Personas y Cultura", desc: "Trabajadores, perfil de riesgo predictivo, comité paritario, contratistas. Score SST automatizado." },
+  { icon: CheckCircle, title: "CAPA Automáticas", desc: "No conformidades generan CAPA automáticas. Causa raíz, avance, cierre. Mejora continua real." },
+  { icon: TrendingDown, title: "Finanzas SST", desc: "ROI de prevención, costos Heinrich 4:1, presupuesto. La SST como centro de costo, no de gasto." },
+];
+
+const standards = [
+  { name: "ISO 45001", desc: "Seguridad y Salud Ocupacional" },
+  { name: "ISO 14001", desc: "Gestión Ambiental" },
+  { name: "ISO 9001", desc: "Gestión de Calidad" },
+  { name: "ISO 27001", desc: "Seguridad de la Información" },
 ];
 
 export default function SolucionesSaasPage() {
   return (
-    <div className="bg-coal grain-dark text-cream min-h-screen">
-      <section className="mx-auto max-w-6xl px-6 py-24">
-        <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold-light">
-          SafetyPro v2.0 · 30 páginas · 101 endpoints · 4 normas ISO
-        </span>
-        <h1 className="mt-5 font-display text-4xl md:text-6xl font-bold tracking-tight max-w-3xl text-balance">
-          El sistema de gestión completo, para cuando ya no basta con una calculadora.
+    <main style={{ background: "#0F0D0A", minHeight: "100vh" }}>
+      {/* Hero */}
+      <section style={{ maxWidth: 960, margin: "0 auto", padding: "60px 20px", textAlign: "center" }}>
+        <h1 style={{ fontFamily: "Syne, sans-serif", fontSize: 42, fontWeight: 800, color: "#F5ECD7", marginBottom: 16, lineHeight: 1.2 }}>
+          El SGI que tu empresa necesita para <span style={{ color: "#D4A017" }}>cumplir con todas las normas</span>
         </h1>
-        <p className="mt-6 max-w-2xl text-lg text-cream/70 leading-relaxed">
-          Gestión documental, auditorías, CAPA, incidentes e indicadores ISO 45001, 14001, 9001 y
-          27001 en una sola plataforma, con inteligencia artificial predictiva y gestión
-          financiera SST. El nivel premium del ecosistema Prevention &amp; Safety.
+        <p style={{ color: "#C8B080", fontSize: 18, marginBottom: 32, maxWidth: 640, margin: "0 auto 32px", lineHeight: 1.6 }}>
+          SafetyPro integra ISO 45001, 14001, 9001 y 27001 en una sola plataforma con IA predictiva, 
+          automatización de procesos y gestión financiera SST.
         </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/herramientas" className="rounded-full bg-gold px-7 py-3.5 font-semibold text-coal hover:bg-gold-light transition-colors">
-            Prueba primero las herramientas gratis
+        <div style={{ display: "flex", justifyContent: "center", gap: 12, flexWrap: "wrap" }}>
+          <Link href="https://safetypro-frontend.vercel.app/pricing"
+            style={{ padding: "14px 32px", background: "#D4A017", color: "#0F0D0A", borderRadius: 10, fontWeight: 700, fontSize: 15, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}>
+            Comenzar prueba gratis <ArrowRight size={18} />
           </Link>
-          <a href="#tecnico" className="rounded-full border border-cream/20 px-7 py-3.5 font-semibold text-cream hover:border-gold/60 transition-colors">
-            Ver detalle técnico
-          </a>
+          <Link href="https://safetypro-frontend.vercel.app/login"
+            style={{ padding: "14px 32px", background: "transparent", color: "#D4A017", border: "1px solid rgba(212,160,23,0.3)", borderRadius: 10, fontWeight: 600, fontSize: 15, textDecoration: "none" }}>
+            Iniciar sesión
+          </Link>
         </div>
       </section>
 
-      {/* Diferenciadores */}
-      <section className="border-t border-cream/10">
-        <div className="mx-auto max-w-6xl px-6 py-16">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-cream mb-8">Diferenciadores</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {DIFERENCIADORES.map((d) => (
-              <div key={d.titulo} className="rounded-xl border border-cream/10 bg-surface p-6">
-                <h3 className="font-display font-bold text-gold-light">{d.titulo}</h3>
-                <p className="mt-2 text-sm text-cream/60 leading-relaxed">{d.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Cobertura por norma ISO */}
-      <section className="border-t border-cream/10">
-        <div className="mx-auto max-w-6xl px-6 py-16">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-cream mb-8">Cobertura normativa</h2>
-          <div className="grid sm:grid-cols-2 gap-5">
-            {PILARES.map((p) => (
-              <div key={p.titulo} className="rounded-xl border border-cream/10 bg-surface p-6">
-                <h3 className="font-display font-bold text-cream">{p.titulo}</h3>
-                <ul className="mt-3 space-y-1.5">
-                  {p.items.map((it) => (
-                    <li key={it} className="text-sm text-cream/60 flex gap-2">
-                      <span className="text-gold-light">·</span>{it}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Resumen técnico */}
-      <section id="tecnico" className="border-t border-cream/10">
-        <div className="mx-auto max-w-6xl px-6 py-16">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-cream mb-8">Resumen técnico</h2>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div>
-              <h3 className="font-mono text-xs uppercase tracking-wider text-gold-light mb-3">Stack</h3>
-              <ul className="space-y-2 text-sm text-cream/70">
-                <li><strong className="text-cream">Frontend:</strong> React, Tailwind CSS, componentes reutilizables (Sidebar, PageHeader, AIChatWidget)</li>
-                <li><strong className="text-cream">Backend:</strong> FastAPI + MongoDB, 101 endpoints en <code className="text-gold-light">server.py</code></li>
-                <li><strong className="text-cream">Deploy recomendado:</strong> Frontend en Vercel, backend en Railway, base de datos en MongoDB Atlas (todos con tier gratuito inicial)</li>
-              </ul>
+      {/* Normas ISO */}
+      <section style={{ maxWidth: 960, margin: "0 auto", padding: "40px 20px" }}>
+        <div style={{ display: "flex", justifyContent: "center", gap: 20, flexWrap: "wrap" }}>
+          {standards.map(s => (
+            <div key={s.name} style={{ background: "#201C14", border: "1px solid rgba(212,160,23,0.15)", borderRadius: 12, padding: "16px 24px", textAlign: "center", minWidth: 160 }}>
+              <div style={{ color: "#D4A017", fontWeight: 700, fontSize: 15 }}>{s.name}</div>
+              <div style={{ color: "#C8B080", fontSize: 12, marginTop: 4 }}>{s.desc}</div>
             </div>
-            <div>
-              <h3 className="font-mono text-xs uppercase tracking-wider text-gold-light mb-3">30 páginas / 22 rutas</h3>
-              <p className="text-sm text-cream/70 leading-relaxed">
-                Organizadas en 7 categorías: públicas (landing, login), dashboard core, estratégicos
-                (BSC, finanzas SST, analítica IA), las 4 normas ISO, personas y cultura (trabajadores,
-                comité paritario, contratistas), operaciones SGI (documentos, auditorías, CAPA,
-                objetivos, alertas, automatización, legal) y sistema (configuración).
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-10 rounded-xl border border-gold/30 bg-gold/5 p-6">
-            <h3 className="font-display font-bold text-cream">Motor de automatización — ejemplo de reglas activas</h3>
-            <pre className="mt-3 font-mono text-xs text-cream/70 leading-relaxed overflow-x-auto">
-{`SI  documento vence en 7 días      → alerta sistema + email responsable
-SI  incidente crítico registrado   → generar CAPA automáticamente
-SI  hallazgo mayor en auditoría    → asignar responsable + plazo 30d
-SI  riesgo crítico evaluado        → escalar a supervisor
-SI  reporte semanal (lun 08:00)    → generar PDF ejecutivo + email gerencia`}
-            </pre>
-          </div>
+          ))}
         </div>
       </section>
 
-      <div className="mx-auto max-w-6xl px-6 pb-16">
-        <AdSlot slot="6666666666" />
-      </div>
-    </div>
+      {/* Problemas que resuelve */}
+      <section style={{ maxWidth: 960, margin: "0 auto", padding: "40px 20px" }}>
+        <h2 style={{ fontFamily: "Syne, sans-serif", fontSize: 28, fontWeight: 800, color: "#D4A017", marginBottom: 32, textAlign: "center" }}>
+          Problemas que resolvemos
+        </h2>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 16 }}>
+          {problems.map(p => (
+            <div key={p.title} style={{ background: "#201C14", border: "1px solid rgba(212,160,23,0.1)", borderRadius: 12, padding: 20 }}>
+              <p.icon size={24} color="#D4A017" style={{ marginBottom: 12 }} />
+              <h3 style={{ color: "#F5ECD7", fontWeight: 600, fontSize: 15, marginBottom: 8 }}>{p.title}</h3>
+              <p style={{ color: "#C8B080", fontSize: 13, lineHeight: 1.6 }}>{p.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Módulos */}
+      <section style={{ maxWidth: 960, margin: "0 auto", padding: "40px 20px" }}>
+        <h2 style={{ fontFamily: "Syne, sans-serif", fontSize: 28, fontWeight: 800, color: "#D4A017", marginBottom: 32, textAlign: "center" }}>
+          Lo que incluye SafetyPro
+        </h2>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 16 }}>
+          {modules.map(m => (
+            <div key={m.title} style={{ background: "#201C14", border: "1px solid rgba(212,160,23,0.1)", borderRadius: 12, padding: 20 }}>
+              <m.icon size={24} color="#D4A017" style={{ marginBottom: 12 }} />
+              <h3 style={{ color: "#F5ECD7", fontWeight: 600, fontSize: 15, marginBottom: 8 }}>{m.title}</h3>
+              <p style={{ color: "#C8B080", fontSize: 13, lineHeight: 1.6 }}>{m.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* CTA Final */}
+      <section style={{ textAlign: "center", padding: "60px 20px" }}>
+        <h2 style={{ fontFamily: "Syne, sans-serif", fontSize: 28, fontWeight: 800, color: "#F5ECD7", marginBottom: 16 }}>
+          ¿Listo para transformar tu gestión SST?
+        </h2>
+        <p style={{ color: "#C8B080", fontSize: 15, marginBottom: 28, maxWidth: 480, margin: "0 auto 28px" }}>
+          Prueba SafetyPro gratis por 7 días. Sin compromiso, con todos los módulos activos.
+        </p>
+        <Link href="https://safetypro-frontend.vercel.app/pricing"
+          style={{ padding: "14px 32px", background: "#D4A017", color: "#0F0D0A", borderRadius: 10, fontWeight: 700, fontSize: 15, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}>
+          Comenzar prueba gratis <ArrowRight size={18} />
+        </Link>
+      </section>
+    </main>
   );
 }

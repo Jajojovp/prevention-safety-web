@@ -30,11 +30,11 @@ export default function SimuladorISOGenerico({ preguntas }) {
   }
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <div className="space-y-3 max-h-[520px] overflow-y-auto pr-1">
         {preguntas.map((texto, i) => (
-          <div key={i} className="rounded-xl border border-ink/10 p-4">
-            <p className="text-[13.5px] text-ink leading-snug">{texto}</p>
+          <div key={i} className="rounded-xl border border-gold/10 p-4">
+            <p className="text-[13.5px] text-cream leading-snug">{texto}</p>
             <div className="mt-3 flex gap-4 text-sm">
               <label className="flex items-center gap-1.5">
                 <input type="radio" name={`q${i}`} checked={respuestas[i] === "cumple"} onChange={() => responder(i, "cumple")} className="accent-gold" />
@@ -62,10 +62,10 @@ export default function SimuladorISOGenerico({ preguntas }) {
             <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
               % de cumplimiento
             </span>
-            <p className="mt-2 font-display text-2xl font-bold text-ink">{resultado.pct.toFixed(0)}%</p>
-            <p className="mt-2 text-sm text-ink-soft">{resultado.madurez}</p>
+            <p className="mt-2 font-display text-2xl font-bold text-cream">{resultado.pct.toFixed(0)}%</p>
+            <p className="mt-2 text-sm text-cream/70">{resultado.madurez}</p>
           </div>
-          <div className="rounded-xl border border-ink/10 p-4 text-sm text-ink">
+          <div className="rounded-xl border border-gold/10 p-4 text-sm text-cream">
             Cumple {resultado.cumplen} de {resultado.total} · No cumple {resultado.noCumplen} de {resultado.total}
           </div>
           {resultado.brechas.length > 0 && (

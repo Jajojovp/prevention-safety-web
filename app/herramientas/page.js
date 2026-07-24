@@ -15,17 +15,17 @@ export default function HerramientasPage({ searchParams }) {
   const tools = activeCategory ? TOOLS.filter((t) => t.category === activeCategory) : TOOLS;
 
   return (
-    <div className="bg-paper">
+    <div className="bg-coal">
       {/* Hero editorial, fondo claro con acentos dorados — modo catálogo */}
-      <section className="border-b border-ink/10">
+      <section className="border-b border-gold/10">
         <div className="mx-auto max-w-7xl px-6 py-16 md:py-20">
           <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold-light" style={{ color: "#9c7a10" }}>
             {TOOLS.length}+ micro aplicaciones
           </span>
-          <h1 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-ink max-w-3xl text-balance">
+          <h1 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-cream max-w-3xl text-balance">
             Cada problema de prevención tiene su propia herramienta.
           </h1>
-          <p className="mt-5 max-w-2xl text-lg text-ink-soft leading-relaxed">
+          <p className="mt-5 max-w-2xl text-lg text-cream/70 leading-relaxed">
             Entra, busca, usa. Sin planillas Excel, sin curvas de aprendizaje: calculadoras
             normativas y generadores con inteligencia artificial listos en segundos.
           </p>
@@ -33,12 +33,12 @@ export default function HerramientasPage({ searchParams }) {
       </section>
 
       {/* Filtros de categoría */}
-      <section className="border-b border-ink/10 bg-white/60 sticky top-[73px] z-30 backdrop-blur">
+      <section className="border-b border-gold/10 bg-coal/80 sticky top-[73px] z-30 backdrop-blur">
         <div className="mx-auto max-w-7xl px-6 py-4 flex flex-wrap gap-2">
           <Link
             href="/herramientas"
             className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-              !activeCategory ? "bg-coal text-gold" : "bg-transparent text-ink-soft hover:bg-ink/5"
+              !activeCategory ? "bg-coal text-gold" : "bg-transparent text-cream/70 hover:bg-gold/10"
             }`}
           >
             Todas
@@ -48,7 +48,7 @@ export default function HerramientasPage({ searchParams }) {
               key={c.slug}
               href={`/herramientas?categoria=${c.slug}`}
               className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-                activeCategory === c.slug ? "bg-coal text-gold" : "bg-transparent text-ink-soft hover:bg-ink/5"
+                activeCategory === c.slug ? "bg-coal text-gold" : "bg-transparent text-cream/70 hover:bg-gold/10"
               }`}
             >
               {c.short}
@@ -72,7 +72,7 @@ export default function HerramientasPage({ searchParams }) {
         </div>
 
         {tools.length === 0 && (
-          <p className="text-ink-soft text-center py-20">No hay herramientas en esta categoría todavía.</p>
+          <p className="text-cream/70 text-center py-20">No hay herramientas en esta categoría todavía.</p>
         )}
       </section>
 

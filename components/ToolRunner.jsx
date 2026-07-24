@@ -19,10 +19,10 @@ export default function ToolRunner({ tool }) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <form onSubmit={handleSubmit} className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       {tool.inputs.length === 0 ? (
         <div className="text-center py-6">
-          <p className="text-ink-soft mb-6">Este recurso está listo para descargar directamente.</p>
+          <p className="text-cream/70 mb-6">Este recurso está listo para descargar directamente.</p>
           <button
             type="submit"
             className="rounded-full bg-coal px-7 py-3.5 font-semibold text-gold hover:bg-ink transition-colors"
@@ -35,22 +35,22 @@ export default function ToolRunner({ tool }) {
           <div className="grid sm:grid-cols-2 gap-5">
             {tool.inputs.map((input) => (
               <label key={input.key} className={`flex flex-col gap-1.5 text-sm ${input.type === "textarea" ? "sm:col-span-2" : ""}`}>
-                <span className="font-medium text-ink">
-                  {input.label} {input.unit && <span className="text-ink-soft font-normal">({input.unit})</span>}
+                <span className="font-medium text-cream">
+                  {input.label} {input.unit && <span className="text-cream/70 font-normal">({input.unit})</span>}
                 </span>
                 {input.type === "textarea" ? (
                   <textarea
                     value={values[input.key]}
                     onChange={(e) => handleChange(input.key, e.target.value)}
                     rows={4}
-                    className="rounded-xl border border-ink/15 px-4 py-3 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+                    className="rounded-xl border border-gold/15 px-4 py-3 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
                     placeholder="Describe con el mayor detalle posible…"
                   />
                 ) : input.type === "select" ? (
                   <select
                     value={values[input.key]}
                     onChange={(e) => handleChange(input.key, e.target.value)}
-                    className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+                    className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
                   >
                     <option value="" disabled>Selecciona…</option>
                     {input.options?.map((opt) => (
@@ -62,7 +62,7 @@ export default function ToolRunner({ tool }) {
                     type="text"
                     value={values[input.key]}
                     onChange={(e) => handleChange(input.key, e.target.value)}
-                    className="rounded-xl border border-ink/15 px-4 py-3 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+                    className="rounded-xl border border-gold/15 px-4 py-3 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
                     placeholder="…"
                   />
                 ) : (
@@ -71,7 +71,7 @@ export default function ToolRunner({ tool }) {
                     step="any"
                     value={values[input.key]}
                     onChange={(e) => handleChange(input.key, e.target.value)}
-                    className="rounded-xl border border-ink/15 px-4 py-3 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+                    className="rounded-xl border border-gold/15 px-4 py-3 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
                     placeholder="0"
                   />
                 )}
@@ -94,15 +94,15 @@ export default function ToolRunner({ tool }) {
             <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
               Resultado
             </span>
-            <p className="mt-2 font-display text-2xl font-bold text-ink">
+            <p className="mt-2 font-display text-2xl font-bold text-cream">
               {typeof result === "string" ? result : result.main}
             </p>
           </div>
 
           {typeof result === "object" && result.extra?.map((item, i) => (
-            <div key={i} className="rounded-xl border border-ink/10 bg-white p-4">
-              <span className="font-mono text-[11px] uppercase tracking-wider text-ink-soft">{item.label}</span>
-              <p className="mt-1 text-ink font-medium">{item.value}</p>
+            <div key={i} className="rounded-xl border border-gold/10 bg-surface p-4">
+              <span className="font-mono text-[11px] uppercase tracking-wider text-cream/70">{item.label}</span>
+              <p className="mt-1 text-cream font-medium">{item.value}</p>
             </div>
           ))}
 

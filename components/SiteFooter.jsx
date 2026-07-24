@@ -3,7 +3,7 @@ import { CATEGORIES } from "@/lib/tools";
 
 export default function SiteFooter() {
   return (
-    <footer className="border-t border-ink/10 bg-coal text-cream">
+    <footer className="border-t border-gold/10 bg-coal text-cream">
       <div className="mx-auto max-w-7xl px-6 py-16 grid grid-cols-2 md:grid-cols-5 gap-10">
         <div className="col-span-2">
           <span className="font-display font-bold text-lg text-gold">Prevention&Safety</span>

@@ -1,5 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [
+      { source: "/soluciones/app", destination: "/soluciones", permanent: true },
+      { source: "/marketplace", destination: "/", permanent: true },
+    ];
+  },
+
   // Headers de seguridad aplicados a TODAS las rutas. Cubren varios puntos
   // del documento de auditoría de ciberseguridad: protección contra
   // clickjacking (X-Frame-Options), XSS/CSP, sniffing de MIME, y política de

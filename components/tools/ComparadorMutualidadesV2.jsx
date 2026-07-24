@@ -43,15 +43,15 @@ export default function ComparadorMutualidadesV2() {
   );
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <p className="text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-4">
         ⚠️ Información general y referencial. La tasa de cotización adicional específica de tu empresa depende de tu
         siniestralidad efectiva y tu actividad económica — debe cotizarse directamente con cada organismo.
       </p>
 
       <label className="mt-5 flex flex-col gap-1.5 text-sm max-w-xs">
-        <span className="font-medium text-ink">Rubro</span>
-        <select value={rubro} onChange={(e) => setRubro(e.target.value)} className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
+        <span className="font-medium text-cream">Rubro</span>
+        <select value={rubro} onChange={(e) => setRubro(e.target.value)} className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
           <option value="">Cualquier rubro</option>
           {RUBROS.slice(1).map((r) => <option key={r} value={r}>{r}</option>)}
         </select>
@@ -59,18 +59,18 @@ export default function ComparadorMutualidadesV2() {
 
       <div className="mt-6 grid sm:grid-cols-3 gap-4">
         {filtradas.map((m) => (
-          <div key={m.nombre} className="rounded-xl border border-ink/10 p-5">
-            <h3 className="font-display font-bold text-ink">{m.nombre}</h3>
-            <ul className="mt-3 list-disc pl-4 text-[12.5px] text-ink-soft space-y-1.5">
+          <div key={m.nombre} className="rounded-xl border border-gold/10 p-5">
+            <h3 className="font-display font-bold text-cream">{m.nombre}</h3>
+            <ul className="mt-3 list-disc pl-4 text-[12.5px] text-cream/70 space-y-1.5">
               {m.fortalezas.map((f) => <li key={f}>{f}</li>)}
             </ul>
           </div>
         ))}
       </div>
 
-      <div className="mt-6 rounded-xl bg-paper border border-ink/10 p-5">
-        <h3 className="font-display font-bold text-ink text-[15px]">¿Qué define tu tasa de cotización adicional?</h3>
-        <p className="mt-2 text-[13px] text-ink-soft leading-relaxed">
+      <div className="mt-6 rounded-xl bg-coal border border-gold/10 p-5">
+        <h3 className="font-display font-bold text-cream text-[15px]">¿Qué define tu tasa de cotización adicional?</h3>
+        <p className="mt-2 text-[13px] text-cream/70 leading-relaxed">
           La Ley 16.744 establece una cotización básica más una cotización adicional diferenciada según el riesgo de
           la actividad y la siniestralidad efectiva de la empresa. Cambiarse de mutualidad no cambia por sí solo esta
           tasa: lo que puede variar son los servicios de prevención, capacitación y atención médica incluidos.

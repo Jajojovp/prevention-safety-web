@@ -21,10 +21,10 @@ export default function BolsaLicitacionesSst() {
   );
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <label className="flex flex-col gap-1.5 text-sm max-w-xs">
-        <span className="font-medium text-ink">Categoría</span>
-        <select value={categoria} onChange={(e) => setCategoria(e.target.value)} className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
+        <span className="font-medium text-cream">Categoría</span>
+        <select value={categoria} onChange={(e) => setCategoria(e.target.value)} className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20">
           <option value="">Todas las categorías</option>
           {CATEGORIAS.slice(1).map((c) => <option key={c} value={c}>{c}</option>)}
         </select>
@@ -32,18 +32,18 @@ export default function BolsaLicitacionesSst() {
 
       <div className="mt-6 space-y-4">
         {filtradas.length === 0 ? (
-          <p className="text-center text-ink-soft py-10">No hay licitaciones con esa categoría.</p>
+          <p className="text-center text-cream/70 py-10">No hay licitaciones con esa categoría.</p>
         ) : (
           filtradas.map((l) => (
-            <div key={l.titulo} className="rounded-xl border border-ink/10 p-5 flex flex-wrap items-center justify-between gap-4">
+            <div key={l.titulo} className="rounded-xl border border-gold/10 p-5 flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h3 className="font-display font-bold text-ink">{l.titulo}</h3>
-                <p className="mt-1 text-[13px] text-ink-soft">{l.organismo}</p>
+                <h3 className="font-display font-bold text-cream">{l.titulo}</h3>
+                <p className="mt-1 text-[13px] text-cream/70">{l.organismo}</p>
                 <span className="mt-2 inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{l.categoria}</span>
               </div>
               <div className="text-right">
                 <p className="font-bold" style={{ color: "#9c7a10" }}>{l.monto}</p>
-                <p className="mt-0.5 text-[12px] text-ink-soft">Cierra: {l.cierre}</p>
+                <p className="mt-0.5 text-[12px] text-cream/70">Cierra: {l.cierre}</p>
                 <button
                   onClick={() => alert("Detalle de ejemplo. En producción redirige a la ficha completa o a Mercado Público.")}
                   className="mt-2 rounded-full bg-coal px-5 py-2.5 text-sm font-semibold text-gold hover:bg-ink transition-colors"
@@ -56,7 +56,7 @@ export default function BolsaLicitacionesSst() {
         )}
       </div>
 
-      <p className="mt-5 text-xs text-ink-soft">
+      <p className="mt-5 text-xs text-cream/70">
         Licitaciones de ejemplo — pendiente integración real con Mercado Público.
       </p>
     </div>

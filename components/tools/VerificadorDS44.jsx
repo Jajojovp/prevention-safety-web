@@ -12,9 +12,9 @@ function Fila({ titulo, activo, detalle }) {
     );
   }
   return (
-    <div className="rounded-xl border border-ink/10 p-4">
-      <div className="font-semibold text-[14px] text-ink-soft">{titulo}</div>
-      <div className="mt-1 text-[13px] text-ink-soft">{detalle}</div>
+    <div className="rounded-xl border border-gold/10 p-4">
+      <div className="font-semibold text-[14px] text-cream/70">{titulo}</div>
+      <div className="mt-1 text-[13px] text-cream/70">{detalle}</div>
     </div>
   );
 }
@@ -36,10 +36,10 @@ export default function VerificadorDS44() {
   }, [n]);
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <label className="flex flex-col gap-2 text-sm">
-        <span className="font-medium text-ink">
-          N° de trabajadores: <span className="font-mono text-ink">{n}</span>
+        <span className="font-medium text-cream">
+          N° de trabajadores: <span className="font-mono text-cream">{n}</span>
         </span>
         <input
           type="range"

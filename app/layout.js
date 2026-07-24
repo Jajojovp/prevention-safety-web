@@ -1,25 +1,23 @@
+import { Syne, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import CookieConsent from "@/components/CookieConsent";
 
-// NOTA: este entorno de build no tiene acceso a fonts.googleapis.com, así que
-// las tipografías se cargan como variables CSS con fallback de sistema. En un
-// entorno con acceso a internet, reemplaza este bloque por:
-//
-//   import { Syne, DM_Sans, JetBrains_Mono } from "next/font/google";
-//   const syne = Syne({ subsets: ["latin"], variable: "--font-syne", weight: ["600","700","800"] });
-//   const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-dm-sans", weight: ["400","500","700"] });
-//   const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", weight: ["400","500"] });
-//
-// y añade sus `.variable` al className del <body> más abajo.
-const fontVariables = {
-  style: {
-    "--font-syne": "'Syne', system-ui, sans-serif",
-    "--font-dm-sans": "'DM Sans', system-ui, sans-serif",
-    "--font-jetbrains": "'JetBrains Mono', ui-monospace, monospace",
-  },
-};
+const syne = Syne({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-syne",
+  display: "swap",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-dm-sans",
+  display: "swap",
+});
 
 export const metadata = {
   metadataBase: new URL("https://preventionandsafety.com"),
@@ -28,7 +26,7 @@ export const metadata = {
     template: "%s | Prevention & Safety",
   },
   description:
-    "Catálogo de más de 50 micro aplicaciones gratuitas de seguridad y salud ocupacional: calculadoras normativas, generadores con IA y checklists descargables para prevencionistas en Chile y Latinoamérica.",
+    "Ecosistema digital de prevención de riesgos laborales para Chile: 53 herramientas SST gratuitas, blog especializado y SafetyPro SaaS.",
   keywords: [
     "herramientas de prevención de riesgos",
     "calculadoras SST",
@@ -70,8 +68,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="es">
       <body
-        style={fontVariables.style}
-        className="font-body bg-paper text-ink antialiased"
+        className={`${syne.variable} ${dmSans.variable} font-sans antialiased bg-coal text-cream`}
       >
         {/* Datos estructurados Schema.org de la organización */}
         <script
@@ -88,6 +85,7 @@ export default function RootLayout({ children }) {
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />
+        <CookieConsent />
       </body>
     </html>
   );

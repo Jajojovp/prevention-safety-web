@@ -54,14 +54,14 @@ export default function MatrizCompetenciasSst() {
   }
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <label className="flex flex-col gap-1.5 text-sm">
-        <span className="font-medium text-ink">Nombre del cargo</span>
+        <span className="font-medium text-cream">Nombre del cargo</span>
         <input
           type="text"
           value={cargo}
           onChange={(e) => setCargo(e.target.value)}
-          className="rounded-xl border border-ink/15 px-4 py-2.5 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+          className="rounded-xl border border-gold/15 px-4 py-2.5 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
         />
       </label>
 
@@ -73,29 +73,29 @@ export default function MatrizCompetenciasSst() {
               placeholder="Competencia"
               value={f.nombre}
               onChange={(e) => actualizarFila(i, "nombre", e.target.value)}
-              className="flex-[2] min-w-[200px] rounded-xl border border-ink/15 px-3.5 py-2.5 text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+              className="flex-[2] min-w-[200px] rounded-xl border border-gold/15 px-3.5 py-2.5 text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
             />
             <select
               value={f.req}
               onChange={(e) => actualizarFila(i, "req", e.target.value)}
-              className="rounded-xl border border-ink/15 px-3 py-2.5 text-sm bg-white"
+              className="rounded-xl border border-gold/15 px-3 py-2.5 text-sm bg-surface"
             >
               {[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>Requerido: {n}</option>)}
             </select>
             <select
               value={f.act}
               onChange={(e) => actualizarFila(i, "act", e.target.value)}
-              className="rounded-xl border border-ink/15 px-3 py-2.5 text-sm bg-white"
+              className="rounded-xl border border-gold/15 px-3 py-2.5 text-sm bg-surface"
             >
               {[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>Actual: {n}</option>)}
             </select>
-            <button onClick={() => eliminarFila(i)} className="px-2 text-ink-soft hover:text-red-600" aria-label="Eliminar fila">✕</button>
+            <button onClick={() => eliminarFila(i)} className="px-2 text-cream/70 hover:text-red-600" aria-label="Eliminar fila">✕</button>
           </div>
         ))}
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-3">
-        <button onClick={agregarFila} className="rounded-full border border-ink/15 px-5 py-2.5 text-sm font-semibold text-ink hover:border-gold/60 transition-colors">
+        <button onClick={agregarFila} className="rounded-full border border-gold/15 px-5 py-2.5 text-sm font-semibold text-cream hover:border-gold/60 transition-colors">
           + Agregar competencia
         </button>
         <button onClick={calcular} className="rounded-full bg-coal px-7 py-2.5 text-sm font-semibold text-gold hover:bg-ink transition-colors">
@@ -111,12 +111,12 @@ export default function MatrizCompetenciasSst() {
             <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
               Cumplimiento del perfil — {cargo}
             </span>
-            <p className="mt-2 font-display text-2xl font-bold text-ink">{pct.toFixed(0)}%</p>
+            <p className="mt-2 font-display text-2xl font-bold text-cream">{pct.toFixed(0)}%</p>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-[13px] border-collapse">
               <thead>
-                <tr className="border-b-2 border-ink/10 text-left">
+                <tr className="border-b-2 border-gold/10 text-left">
                   <th className="py-2 pr-3">Competencia</th>
                   <th className="py-2 pr-3 text-right">Requerido</th>
                   <th className="py-2 pr-3 text-right">Actual</th>

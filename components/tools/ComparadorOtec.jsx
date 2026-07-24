@@ -41,14 +41,14 @@ export default function ComparadorOtec() {
   );
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <div className="grid sm:grid-cols-2 gap-4">
         <label className="flex flex-col gap-1.5 text-sm">
-          <span className="font-medium text-ink">Región</span>
+          <span className="font-medium text-cream">Región</span>
           <select
             value={region}
             onChange={(e) => setRegion(e.target.value)}
-            className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+            className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
           >
             {REGIONES.map((r) => (
               <option key={r.value} value={r.value}>{r.label}</option>
@@ -56,11 +56,11 @@ export default function ComparadorOtec() {
           </select>
         </label>
         <label className="flex flex-col gap-1.5 text-sm">
-          <span className="font-medium text-ink">Especialidad</span>
+          <span className="font-medium text-cream">Especialidad</span>
           <select
             value={especialidad}
             onChange={(e) => setEspecialidad(e.target.value)}
-            className="rounded-xl border border-ink/15 px-4 py-3 bg-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+            className="rounded-xl border border-gold/15 px-4 py-3 bg-surface focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
           >
             {ESPECIALIDADES.map((e) => (
               <option key={e.value} value={e.value}>{e.label}</option>
@@ -76,22 +76,22 @@ export default function ComparadorOtec() {
           </div>
         ) : (
           filtrados.map((o) => (
-            <div key={o.nombre} className="rounded-xl border border-ink/10 p-4">
-              <div className="font-semibold text-[14px] text-ink">{o.nombre}</div>
-              <div className="mt-1 text-[13px] text-ink-soft">{o.desc}</div>
+            <div key={o.nombre} className="rounded-xl border border-gold/10 p-4">
+              <div className="font-semibold text-[14px] text-cream">{o.nombre}</div>
+              <div className="mt-1 text-[13px] text-cream/70">{o.desc}</div>
             </div>
           ))
         )}
       </div>
 
-      <p className="mt-5 text-xs text-ink-soft">
+      <p className="mt-5 text-xs text-cream/70">
         Directorio de ejemplo con fines ilustrativos. Para el listado oficial y actualizado de
         OTEC vigentes en Chile, consulta el{" "}
         <a
           href="https://sence.gob.cl/organismos/otec"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline hover:text-ink"
+          className="underline hover:text-cream"
         >
           registro público de SENCE
         </a>{" "}

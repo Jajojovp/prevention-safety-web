@@ -63,7 +63,7 @@ export default function ParetoDefectos() {
   }
 
   return (
-    <div className="rounded-2xl border border-ink/10 bg-white p-6 md:p-8">
+    <div className="rounded-2xl border border-gold/10 bg-surface p-6 md:p-8">
       <div className="space-y-2.5">
         {filas.map((f, i) => (
           <div key={i} className="flex gap-2.5">
@@ -72,7 +72,7 @@ export default function ParetoDefectos() {
               placeholder="Tipo de defecto"
               value={f.nombre}
               onChange={(e) => actualizarFila(i, "nombre", e.target.value)}
-              className="flex-[2] rounded-xl border border-ink/15 px-3.5 py-2.5 text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+              className="flex-[2] rounded-xl border border-gold/15 px-3.5 py-2.5 text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
             />
             <input
               type="number"
@@ -80,9 +80,9 @@ export default function ParetoDefectos() {
               placeholder="Cantidad"
               value={f.valor}
               onChange={(e) => actualizarFila(i, "valor", e.target.value)}
-              className="flex-1 rounded-xl border border-ink/15 px-3.5 py-2.5 text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
+              className="flex-1 rounded-xl border border-gold/15 px-3.5 py-2.5 text-sm focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20"
             />
-            <button onClick={() => eliminarFila(i)} className="px-2 text-ink-soft hover:text-red-600" aria-label="Eliminar fila">
+            <button onClick={() => eliminarFila(i)} className="px-2 text-cream/70 hover:text-red-600" aria-label="Eliminar fila">
               ✕
             </button>
           </div>
@@ -92,7 +92,7 @@ export default function ParetoDefectos() {
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <button
           onClick={agregarFila}
-          className="rounded-full border border-ink/15 px-5 py-2.5 text-sm font-semibold text-ink hover:border-gold/60 transition-colors"
+          className="rounded-full border border-gold/15 px-5 py-2.5 text-sm font-semibold text-cream hover:border-gold/60 transition-colors"
         >
           + Agregar defecto
         </button>
@@ -112,12 +112,12 @@ export default function ParetoDefectos() {
             <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
               Causas que explican el 80% de los defectos
             </span>
-            <p className="mt-2 font-display text-2xl font-bold text-ink">
+            <p className="mt-2 font-display text-2xl font-bold text-cream">
               {causas80} {causas80 === 1 ? "causa" : "causas"} de {datos.length}
             </p>
           </div>
 
-          <div className="rounded-xl border border-ink/10 p-4" style={{ height: 320 }}>
+          <div className="rounded-xl border border-gold/10 p-4" style={{ height: 320 }}>
             <ResponsiveContainer width="100%" height="100%">
               <ComposedChart data={datos} margin={{ top: 10, right: 10, left: -20, bottom: 40 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#eee" />
@@ -135,7 +135,7 @@ export default function ParetoDefectos() {
           <div className="overflow-x-auto">
             <table className="w-full text-[13px] border-collapse">
               <thead>
-                <tr className="border-b-2 border-ink/10 text-left">
+                <tr className="border-b-2 border-gold/10 text-left">
                   <th className="py-2 pr-3">Defecto</th>
                   <th className="py-2 pr-3 text-right">Cant.</th>
                   <th className="py-2 pr-3 text-right">%</th>

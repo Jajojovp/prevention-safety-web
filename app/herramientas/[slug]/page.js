@@ -33,14 +33,14 @@ export default function ToolDetailPage({ params }) {
   const related = getToolsByCategory(tool.category).filter((t) => t.slug !== tool.slug).slice(0, 3);
 
   return (
-    <div className="bg-paper">
+    <div className="bg-coal">
       {/* Breadcrumb SEO */}
-      <div className="mx-auto max-w-4xl px-6 pt-8 text-sm text-ink-soft font-mono">
+      <div className="mx-auto max-w-4xl px-6 pt-8 text-sm text-cream/70 font-mono">
         <Link href="/herramientas" className="hover:text-gold-light" style={{}}>
           Herramientas
         </Link>{" "}
         / <Link href={`/herramientas?categoria=${tool.category}`} className="hover:text-gold-light">{category?.short}</Link>{" "}
-        / <span className="text-ink">{tool.name}</span>
+        / <span className="text-cream">{tool.name}</span>
       </div>
 
       {/* Hero de la herramienta */}
@@ -56,10 +56,10 @@ export default function ToolDetailPage({ params }) {
           )}
         </div>
 
-        <h1 className="mt-5 font-display text-3xl md:text-4xl font-bold tracking-tight text-ink text-balance">
+        <h1 className="mt-5 font-display text-3xl md:text-4xl font-bold tracking-tight text-cream text-balance">
           {tool.name}
         </h1>
-        <p className="mt-3 text-xl text-ink-soft leading-relaxed">{tool.tagline}</p>
+        <p className="mt-3 text-xl text-cream/70 leading-relaxed">{tool.tagline}</p>
 
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
@@ -70,7 +70,7 @@ export default function ToolDetailPage({ params }) {
           </Link>
           <a
             href="#detalle"
-            className="rounded-full border border-ink/15 px-7 py-3.5 font-semibold text-ink hover:border-gold/60 transition-colors"
+            className="rounded-full border border-gold/15 px-7 py-3.5 font-semibold text-cream hover:border-gold/60 transition-colors"
           >
             Ver cómo funciona
           </a>
@@ -79,40 +79,40 @@ export default function ToolDetailPage({ params }) {
 
       {/* Contenido SEO: problema / usuario / tiempo ahorrado */}
       <section id="detalle" className="mx-auto max-w-4xl px-6 py-4">
-        <div className="grid sm:grid-cols-3 gap-4 border-y border-ink/10 py-8">
+        <div className="grid sm:grid-cols-3 gap-4 border-y border-gold/10 py-8">
           <div>
-            <h2 className="font-mono text-[11px] uppercase tracking-[0.15em] text-ink-soft/70">Problema que resuelve</h2>
-            <p className="mt-2 text-sm text-ink leading-relaxed">{tool.problem}</p>
+            <h2 className="font-mono text-[11px] uppercase tracking-[0.15em] text-cream/50">Problema que resuelve</h2>
+            <p className="mt-2 text-sm text-cream leading-relaxed">{tool.problem}</p>
           </div>
           <div>
-            <h2 className="font-mono text-[11px] uppercase tracking-[0.15em] text-ink-soft/70">¿Quién la necesita?</h2>
-            <p className="mt-2 text-sm text-ink leading-relaxed">{tool.user}</p>
+            <h2 className="font-mono text-[11px] uppercase tracking-[0.15em] text-cream/50">¿Quién la necesita?</h2>
+            <p className="mt-2 text-sm text-cream leading-relaxed">{tool.user}</p>
           </div>
           <div>
-            <h2 className="font-mono text-[11px] uppercase tracking-[0.15em] text-ink-soft/70">Tiempo ahorrado</h2>
-            <p className="mt-2 text-sm text-ink leading-relaxed">{tool.timeSaved}</p>
+            <h2 className="font-mono text-[11px] uppercase tracking-[0.15em] text-cream/50">Tiempo ahorrado</h2>
+            <p className="mt-2 text-sm text-cream leading-relaxed">{tool.timeSaved}</p>
           </div>
         </div>
 
         {tool.formulaLabel && (
           <div className="mt-8 rounded-2xl bg-surface-2/5 border border-gold/20 p-6">
-            <h2 className="font-display font-bold text-ink mb-2">Cómo se calcula</h2>
-            <code className="block font-mono text-sm text-ink-soft bg-white rounded-lg px-4 py-3 border border-ink/10">
+            <h2 className="font-display font-bold text-cream mb-2">Cómo se calcula</h2>
+            <code className="block font-mono text-sm text-cream/70 bg-surface rounded-lg px-4 py-3 border border-gold/10">
               {tool.formulaLabel}
             </code>
           </div>
         )}
 
         <div className="mt-10 grid sm:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-ink/10 p-6">
-            <h3 className="font-display font-bold text-ink">Plan gratuito</h3>
-            <p className="mt-2 text-sm text-ink-soft">{tool.monetization.gratis}</p>
+          <div className="rounded-2xl border border-gold/10 p-6">
+            <h3 className="font-display font-bold text-cream">Plan gratuito</h3>
+            <p className="mt-2 text-sm text-cream/70">{tool.monetization.gratis}</p>
           </div>
           <div className="rounded-2xl border border-gold/40 bg-gold/5 p-6">
-            <h3 className="font-display font-bold text-ink flex items-center gap-2">
+            <h3 className="font-display font-bold text-cream flex items-center gap-2">
               Plan premium <span className="text-[10px] font-mono uppercase bg-coal text-gold px-2 py-0.5 rounded-full">Pro</span>
             </h3>
-            <p className="mt-2 text-sm text-ink-soft">{tool.monetization.premium}</p>
+            <p className="mt-2 text-sm text-cream/70">{tool.monetization.premium}</p>
           </div>
         </div>
 
@@ -121,8 +121,8 @@ export default function ToolDetailPage({ params }) {
 
       {/* Herramientas relacionadas */}
       {related.length > 0 && (
-        <section className="mx-auto max-w-4xl px-6 py-14 border-t border-ink/10 mt-8">
-          <h2 className="font-display text-2xl font-bold text-ink mb-6">
+        <section className="mx-auto max-w-4xl px-6 py-14 border-t border-gold/10 mt-8">
+          <h2 className="font-display text-2xl font-bold text-cream mb-6">
             Otras herramientas de {category?.short.toLowerCase()}
           </h2>
           <div className="grid sm:grid-cols-3 gap-5">
