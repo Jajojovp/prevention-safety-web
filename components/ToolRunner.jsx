@@ -91,7 +91,7 @@ export default function ToolRunner({ tool }) {
       {result && (
         <div className="mt-8 space-y-3">
           <div className="rounded-xl bg-gold/10 border border-gold/40 p-6">
-            <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
+            <span className="font-mono text-[11px] uppercase tracking-[0.15em] text-gold">
               Resultado
             </span>
             <p className="mt-2 font-display text-2xl font-bold text-cream">

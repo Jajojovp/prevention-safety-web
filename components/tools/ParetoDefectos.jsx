@@ -109,7 +109,7 @@ export default function ParetoDefectos() {
       {mostrar && datos.length > 0 && (
         <div className="mt-8 space-y-5">
           <div className="rounded-xl bg-gold/10 border border-gold/40 p-6">
-            <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
+            <span className="font-mono text-[11px] uppercase tracking-[0.15em] text-gold">
               Causas que explican el 80% de los defectos
             </span>
             <p className="mt-2 font-display text-2xl font-bold text-cream">

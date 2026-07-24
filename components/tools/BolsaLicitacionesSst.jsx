@@ -39,10 +39,10 @@ export default function BolsaLicitacionesSst() {
               <div>
                 <h3 className="font-display font-bold text-cream">{l.titulo}</h3>
                 <p className="mt-1 text-[13px] text-cream/70">{l.organismo}</p>
-                <span className="mt-2 inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{l.categoria}</span>
+                <span className="mt-2 inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono text-gold">{l.categoria}</span>
               </div>
               <div className="text-right">
-                <p className="font-bold" style={{ color: "#9c7a10" }}>{l.monto}</p>
+                <p className="font-bold text-gold">{l.monto}</p>
                 <p className="mt-0.5 text-[12px] text-cream/70">Cierra: {l.cierre}</p>
                 <button
                   onClick={() => alert("Detalle de ejemplo. En producción redirige a la ficha completa o a Mercado Público.")}

@@ -7,7 +7,7 @@ export default function ToolCard({ tool }) {
   return (
     <div className="group relative flex flex-col rounded-2xl border border-gold/10 bg-surface p-6 transition-all hover:border-gold/60 hover:shadow-[0_4px_24px_-4px_rgba(212,160,23,0.25)]">
       <div className="flex items-start justify-between gap-3">
-        <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider text-gold-light" style={{ color: "#9c7a10" }}>
+        <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider text-gold">
           {category?.short}
         </span>
         {tool.aiPowered && (

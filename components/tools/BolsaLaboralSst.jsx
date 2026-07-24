@@ -51,10 +51,10 @@ export default function BolsaLaboralSst() {
               <div>
                 <h3 className="font-display font-bold text-cream">{v.cargo}</h3>
                 <p className="mt-1 text-[13px] text-cream/70">{v.empresa} · {v.region} · {v.modalidad}</p>
-                <span className="mt-2 inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{v.area}</span>
+                <span className="mt-2 inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono text-gold">{v.area}</span>
               </div>
               <div className="text-right">
-                <p className="font-bold" style={{ color: "#9c7a10" }}>{v.renta}</p>
+                <p className="font-bold text-gold">{v.renta}</p>
                 <button
                   onClick={() => alert("Postulación de ejemplo. En producción esto abre el formulario real o redirige al portal de la empresa.")}
                   className="mt-2 rounded-full bg-coal px-5 py-2.5 text-sm font-semibold text-gold hover:bg-ink transition-colors"

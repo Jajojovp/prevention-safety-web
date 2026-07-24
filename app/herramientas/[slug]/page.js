@@ -46,7 +46,7 @@ export default function ToolDetailPage({ params }) {
       {/* Hero de la herramienta */}
       <section className="mx-auto max-w-4xl px-6 pt-8 pb-12">
         <div className="flex items-center gap-3">
-          <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider" style={{ color: "#9c7a10" }}>
+          <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider text-gold">
             {category?.short}
           </span>
           {tool.aiPowered && (

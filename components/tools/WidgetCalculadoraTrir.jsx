@@ -75,7 +75,7 @@ export default function WidgetCalculadoraTrir() {
 
         {mostrar && resultado && (
           <div className="mt-6 rounded-xl bg-gold/10 border border-gold/40 p-6">
-            <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>TRIR</span>
+            <span className="font-mono text-[11px] uppercase tracking-[0.15em] text-gold">TRIR</span>
             <p className="mt-2 font-display text-2xl font-bold text-cream">{resultado.trir.toFixed(2)}</p>
             <p className="mt-1 text-xs text-cream/70 font-mono">(Incidentes × 200.000) / Horas hombre</p>
             <p className="mt-2 text-sm text-cream/70">{resultado.interpretacion}</p>

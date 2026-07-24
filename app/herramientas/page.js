@@ -19,7 +19,7 @@ export default function HerramientasPage({ searchParams }) {
       {/* Hero editorial, fondo claro con acentos dorados — modo catálogo */}
       <section className="border-b border-gold/10">
         <div className="mx-auto max-w-7xl px-6 py-16 md:py-20">
-          <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold-light" style={{ color: "#9c7a10" }}>
+          <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold">
             {TOOLS.length}+ micro aplicaciones
           </span>
           <h1 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-cream max-w-3xl text-balance">

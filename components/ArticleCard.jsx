@@ -10,7 +10,7 @@ export default function ArticleCard({ article }) {
 
   return (
     <Link href={`/conocimiento/articulos/${article.slug}`} className="group block py-7 border-b border-gold/10">
-      <span className="font-mono text-[11px] uppercase tracking-wider" style={{ color: "#9c7a10" }}>
+      <span className="font-mono text-[11px] uppercase tracking-wider text-gold">
         {category?.short}
       </span>
       <h2 className="mt-2 font-display text-2xl font-bold text-cream leading-snug group-hover:text-gold-light transition-colors">

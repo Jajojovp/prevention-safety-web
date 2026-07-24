@@ -34,7 +34,7 @@ export default function ToolUsePage({ params }) {
       </div>
 
       <section className="mx-auto max-w-3xl px-6 pt-6 pb-12">
-        <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider" style={{ color: "#9c7a10" }}>
+        <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider text-gold">
           {category?.short}
         </span>
         <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-cream">{tool.name}</h1>

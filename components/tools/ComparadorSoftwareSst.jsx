@@ -45,11 +45,11 @@ export default function ComparadorSoftwareSst() {
                 <div>
                   <h3 className="font-display font-bold text-cream">{s.nombre}</h3>
                   <div className="mt-1.5 flex gap-2">
-                    <span className="inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{s.tamano}</span>
-                    <span className="inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono" style={{ color: "#9c7a10" }}>{s.norma}</span>
+                    <span className="inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono text-gold">{s.tamano}</span>
+                    <span className="inline-flex rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-mono text-gold">{s.norma}</span>
                   </div>
                 </div>
-                <p className="font-bold" style={{ color: "#9c7a10" }}>{s.precioDesde}</p>
+                <p className="font-bold text-gold">{s.precioDesde}</p>
               </div>
               <ul className="mt-3 list-disc pl-5 text-[13px] text-cream/70 space-y-1">
                 {s.destacado.map((d) => (

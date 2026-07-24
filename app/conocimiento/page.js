@@ -34,7 +34,7 @@ export default function ConocimientoPage({ searchParams }) {
       </section>
 
       {/* Filtros de categoría */}
-      <section className="border-b border-gold/10 bg-white/60 sticky top-[73px] z-30 backdrop-blur">
+      <section className="border-b border-gold/10 bg-coal/80 sticky top-[73px] z-30 backdrop-blur">
         <div className="mx-auto max-w-2xl px-6 py-4 flex flex-wrap gap-2">
           <Link
             href="/conocimiento"

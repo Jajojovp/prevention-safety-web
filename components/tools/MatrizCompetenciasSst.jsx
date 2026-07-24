@@ -108,7 +108,7 @@ export default function MatrizCompetenciasSst() {
       {mostrar && datos.length > 0 && (
         <div className="mt-8 space-y-4">
           <div className="rounded-xl bg-gold/10 border border-gold/40 p-6">
-            <span className="font-mono text-[11px] uppercase tracking-[0.15em]" style={{ color: "#9c7a10" }}>
+            <span className="font-mono text-[11px] uppercase tracking-[0.15em] text-gold">
               Cumplimiento del perfil — {cargo}
             </span>
             <p className="mt-2 font-display text-2xl font-bold text-cream">{pct.toFixed(0)}%</p>

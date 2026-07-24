@@ -42,7 +42,7 @@ export default function ArticleDetailPage({ params }) {
       </div>
 
       <article className="mx-auto max-w-2xl px-6 pt-6 pb-16">
-        <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider" style={{ color: "#9c7a10" }}>
+        <span className="inline-flex items-center rounded-full bg-gold/10 px-3 py-1 text-[11px] font-mono font-medium uppercase tracking-wider text-gold">
           {category?.short}
         </span>
         <h1 className="mt-5 font-display text-3xl md:text-[2.5rem] leading-[1.15] font-bold tracking-tight text-cream text-balance">
