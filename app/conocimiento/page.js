@@ -16,17 +16,17 @@ export default function ConocimientoPage({ searchParams }) {
   const sorted = [...articles].sort((a, b) => (a.date < b.date ? 1 : -1));
 
   return (
-    <div className="bg-paper">
+    <div className="bg-coal">
       {/* Hero editorial: mucho espacio en blanco, tipo Medium */}
-      <section className="border-b border-ink/10">
+      <section className="border-b border-gold/10">
         <div className="mx-auto max-w-2xl px-6 py-16 md:py-20">
-          <span className="font-mono text-xs uppercase tracking-[0.25em]" style={{ color: "#9c7a10" }}>
+          <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold">
             Conocimiento
           </span>
-          <h1 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-ink text-balance">
+          <h1 className="mt-4 font-display text-4xl md:text-5xl font-bold tracking-tight text-cream text-balance">
             Prevención, ISO y gestión, explicados sin lenguaje legal.
           </h1>
-          <p className="mt-5 text-lg text-ink-soft leading-relaxed">
+          <p className="mt-5 text-lg text-cream/70 leading-relaxed">
             Artículos sobre seguridad y salud ocupacional, sistemas de gestión ISO, cultura
             preventiva, medio ambiente y tecnología aplicada a la prevención de riesgos en Chile.
           </p>
@@ -34,12 +34,12 @@ export default function ConocimientoPage({ searchParams }) {
       </section>
 
       {/* Filtros de categoría */}
-      <section className="border-b border-ink/10 bg-white/60 sticky top-[73px] z-30 backdrop-blur">
+      <section className="border-b border-gold/10 bg-white/60 sticky top-[73px] z-30 backdrop-blur">
         <div className="mx-auto max-w-2xl px-6 py-4 flex flex-wrap gap-2">
           <Link
             href="/conocimiento"
             className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-              !activeCategory ? "bg-coal text-gold" : "bg-transparent text-ink-soft hover:bg-ink/5"
+              !activeCategory ? "bg-coal text-gold" : "bg-transparent text-cream/70 hover:bg-cream/5"
             }`}
           >
             Todos
@@ -49,7 +49,7 @@ export default function ConocimientoPage({ searchParams }) {
               key={c.slug}
               href={`/conocimiento?categoria=${c.slug}`}
               className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-                activeCategory === c.slug ? "bg-coal text-gold" : "bg-transparent text-ink-soft hover:bg-ink/5"
+                activeCategory === c.slug ? "bg-coal text-gold" : "bg-transparent text-cream/70 hover:bg-cream/5"
               }`}
             >
               {c.short}
@@ -67,7 +67,7 @@ export default function ConocimientoPage({ searchParams }) {
         ))}
 
         {sorted.length === 0 && (
-          <p className="text-ink-soft text-center py-20">No hay artículos en esta categoría todavía.</p>
+          <p className="text-cream/70 text-center py-20">No hay artículos en esta categoría todavía.</p>
         )}
       </section>
 

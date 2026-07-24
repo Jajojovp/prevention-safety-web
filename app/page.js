@@ -13,17 +13,17 @@ const featured = TOOLS.slice(0, 6);
 
 export default function HomePage() {
   return (
-    <div className="bg-paper">
+    <div className="bg-coal">
       {/* Hero */}
-      <section className="border-b border-ink/10">
+      <section className="border-b border-gold/10">
         <div className="mx-auto max-w-7xl px-6 py-20 md:py-28">
-          <span className="font-mono text-xs uppercase tracking-[0.25em]" style={{ color: "#9c7a10" }}>
+          <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold">
             Prevención · Calidad · Medio ambiente · IA
           </span>
-          <h1 className="mt-5 font-display text-4xl md:text-6xl font-bold tracking-tight text-ink max-w-3xl text-balance">
+          <h1 className="mt-5 font-display text-4xl md:text-6xl font-bold tracking-tight text-cream max-w-3xl text-balance">
             Entra buscando una calculadora. Sal con todo un sistema de gestión.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg text-ink-soft leading-relaxed">
+          <p className="mt-6 max-w-2xl text-lg text-cream/70 leading-relaxed">
             Prevention & Safety reúne más de {TOOLS.length} micro aplicaciones gratuitas, una
             biblioteca de conocimiento en SST y un SaaS completo (SafetyPro) para cuando tu
             empresa necesite gestionar todo el sistema, no solo un cálculo puntual.
@@ -31,13 +31,13 @@ export default function HomePage() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               href="/herramientas"
-              className="rounded-full bg-coal px-7 py-3.5 font-semibold text-gold hover:bg-ink transition-colors"
+              className="rounded-full bg-gold px-7 py-3.5 font-semibold text-coal hover:bg-gold-light transition-colors"
             >
               Explorar herramientas gratis →
             </Link>
             <Link
               href="/soluciones/saas"
-              className="rounded-full border border-ink/15 px-7 py-3.5 font-semibold text-ink hover:border-gold/60 transition-colors"
+              className="rounded-full border border-gold/30 px-7 py-3.5 font-semibold text-gold hover:border-gold/60 transition-colors"
             >
               Conocer SafetyPro SaaS
             </Link>
@@ -67,13 +67,13 @@ export default function HomePage() {
           <Link
             key={pillar.title}
             href={pillar.href}
-            className="group rounded-2xl border border-ink/10 p-8 hover:border-gold/60 transition-colors"
+            className="group rounded-2xl border border-gold/10 p-8 hover:border-gold/60 transition-colors"
           >
-            <h2 className="font-display text-xl font-bold text-ink group-hover:text-gold-light transition-colors">
+            <h2 className="font-display text-xl font-bold text-cream group-hover:text-gold-light transition-colors">
               {pillar.title}
             </h2>
-            <p className="mt-3 text-sm text-ink-soft leading-relaxed">{pillar.desc}</p>
-            <span className="mt-4 inline-block text-sm font-semibold text-ink">Ver más →</span>
+            <p className="mt-3 text-sm text-cream/70 leading-relaxed">{pillar.desc}</p>
+            <span className="mt-4 inline-block text-sm font-semibold text-cream">Ver más →</span>
           </Link>
         ))}
       </section>
@@ -81,8 +81,8 @@ export default function HomePage() {
       {/* Herramientas destacadas */}
       <section className="mx-auto max-w-7xl px-6 pb-20">
         <div className="flex items-center justify-between mb-6">
-          <h2 className="font-display text-2xl font-bold text-ink">Herramientas destacadas</h2>
-          <Link href="/herramientas" className="text-sm font-semibold text-ink hover:text-gold-light">
+          <h2 className="font-display text-2xl font-bold text-cream">Herramientas destacadas</h2>
+          <Link href="/herramientas" className="text-sm font-semibold text-cream hover:text-gold-light">
             Ver todas →
           </Link>
         </div>
