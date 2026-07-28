@@ -61,7 +61,7 @@ export default function HomePage() {
           {
             title: "SaaS",
             desc: "SafetyPro: gestión documental, auditorías, CAPA, incidentes e indicadores ISO en una sola plataforma premium.",
-            href: "/saas",
+            href: "/soluciones/saas",
           },
         ].map((pillar) => (
           <Link

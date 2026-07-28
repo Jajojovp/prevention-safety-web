@@ -13,8 +13,6 @@ export default function sitemap() {
     { url: `${BASE_URL}/herramientas`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/conocimiento`, changeFrequency: "daily", priority: 0.9 },
     { url: `${BASE_URL}/soluciones/saas`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/soluciones/app`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/marketplace`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${BASE_URL}/noticias`, changeFrequency: "daily", priority: 0.6 },
     { url: `${BASE_URL}/privacidad`, changeFrequency: "yearly", priority: 0.2 },
     { url: `${BASE_URL}/terminos`, changeFrequency: "yearly", priority: 0.2 },

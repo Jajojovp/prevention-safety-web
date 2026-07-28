@@ -34,9 +34,7 @@ export default function SiteFooter() {
           </h4>
           <ul className="space-y-2.5 text-sm text-cream/70">
             <li><Link href="/soluciones/saas" className="hover:text-gold transition-colors">SafetyPro SaaS</Link></li>
-            <li><Link href="/soluciones/app" className="hover:text-gold transition-colors">App Android</Link></li>
             <li><Link href="/conocimiento" className="hover:text-gold transition-colors">Blog y biblioteca</Link></li>
-            <li><Link href="/marketplace" className="hover:text-gold transition-colors">Marketplace</Link></li>
           </ul>
         </div>
 
